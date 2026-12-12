@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="占彩堂。個性豊かなAI占い師が、恋愛・仕事・金運・人間関係を占います。">
+<title>占彩堂｜星とカードが導く、あなたのための占い館</title>
+<style>
+:root{--bg:#0b0e18;--panel:#151a29;--panel2:#1c2335;--gold:#d9bd82;--gold2:#f2e2bd;--text:#f7f2e9;--muted:#b7b1c0;--line:#353b50;--rose:#bd8d9e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:"Yu Mincho","Hiragino Mincho ProN",serif;line-height:1.8}button,input,select,textarea{font:inherit}a{color:inherit}.wrap{width:min(1080px,calc(100% - 34px));margin:auto}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff18}.logo{font-size:23px;letter-spacing:.18em;color:var(--gold2)}.logo small{display:block;font:9px Arial;letter-spacing:.25em;color:var(--muted);text-align:center}.nav{display:flex;gap:18px;font:12px Arial;color:var(--muted)}.nav a{text-decoration:none}
+.hero{text-align:center;padding:78px 15px 70px;background:radial-gradient(ellipse at 50% 20%,#39344e,#171b2d 48%,#0b0e18 82%);position:relative}.eyebrow{font:11px Arial;letter-spacing:.3em;color:var(--gold)}h1{font-size:clamp(30px,6vw,52px);font-weight:500;line-height:1.45;letter-spacing:.08em;margin:18px 0}.hero p{color:var(--muted);font-size:14px}.btn{display:inline-block;border:0;background:linear-gradient(110deg,#c5a365,#f2e2bd);color:#171725;text-decoration:none;padding:12px 24px;cursor:pointer;font-size:13px;letter-spacing:.06em;border-radius:2px}.btn.secondary{background:transparent;color:var(--gold2);border:1px solid var(--gold)}
+section{padding:62px 0}.head{text-align:center;margin-bottom:28px}.head h2{font-size:27px;font-weight:500;letter-spacing:.1em;margin:7px}.head p{color:var(--muted);font-size:13px;margin:0}.panel{background:var(--panel);border:1px solid var(--line);padding:25px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.reader{background:linear-gradient(145deg,#1b2133,#111624);border:1px solid var(--line);padding:22px;text-align:center}.reader .avatar{font-size:37px;color:var(--gold)}.reader h3{font-size:18px;font-weight:500;margin:5px}.reader .special{color:var(--gold);font-size:11px}.reader p{color:var(--muted);font-size:12px;min-height:62px}.reader button{margin-top:8px}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field label{display:block;color:var(--gold2);font-size:12px;margin-bottom:5px}.field input,.field select,.field textarea{width:100%;background:#0d1220;color:var(--text);border:1px solid #454b60;padding:11px;border-radius:2px}.field textarea{min-height:86px}.full{grid-column:1/-1}.result{display:none;margin-top:20px;padding:22px;background:#0e1422;border:1px solid #766344}.result.show{display:block}.result h3{color:var(--gold2);font-weight:500;margin:0}.result p{font-size:14px;color:#ded9e4}.result .small{font-size:11px;color:var(--muted)}
+.tarotrow{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}.tarot{height:150px;border:1px solid #9b8050;background:linear-gradient(145deg,#29213d,#121727);color:var(--gold2);font-size:30px;cursor:pointer}.tarot span{display:block;font-size:11px;letter-spacing:.1em}.tarot.chosen{outline:2px solid var(--gold);background:#40344a}
+.menu-card{background:var(--panel);border:1px solid var(--line);padding:22px}.menu-card h3{font-weight:500;margin:8px 0}.menu-card p{font-size:12px;color:var(--muted);min-height:62px}.price{font-size:23px;color:var(--gold2)}.price small{font-size:10px;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.step{background:var(--panel);padding:18px;border-top:1px solid var(--gold)}.step b{color:var(--gold);font:11px Arial;letter-spacing:.15em}.step p{font-size:12px;color:var(--muted)}
+.note{font-size:11px;color:#a49eae;text-align:center;margin:20px auto;max-width:850px}
+footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font:11px Arial}
+@media(max-width:680px){.nav{gap:9px;font-size:10px}.nav a:nth-child(2),.nav a:nth-child(3){display:none}.grid,.steps{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.full{grid-column:auto}.tarot{height:125px}}
+</style></head>
+<body>
+<header class="wrap"><div class="logo">占彩堂<small>SENSAIDO · AI FORTUNE SALON</small></div><nav class="nav"><a href="#readers">占い師</a><a href="#free">無料鑑定</a><a href="#tarot">タロット</a><a href="#compat">相性占い</a><a href="#menu">鑑定メニュー</a></nav></header>
+<div class="hero"><div class="eyebrow">A SALON OF WISDOM & STARS</div><h1>あなたの想いに寄り添う、<br>特別な占い体験。</h1><p>個性豊かなAI占い師たちが、恋愛・仕事・金運・人生のヒントをお届けします。</p><a class="btn" href="#readers">占い師を選ぶ</a></div>
+<main>
+<section id="readers"><div class="wrap"><div class="head"><span class="eyebrow">OUR FORTUNE TELLERS</span><h2>占彩堂の占い師</h2><p>相談したいテーマに合わせて、あなたに合う占い師をお選びください。</p></div><div class="grid" id="readerGrid"></div></div></section>
+<section id="free" style="background:#111624"><div class="wrap"><div class="head"><span class="eyebrow">FREE PERSONAL READING</span><h2>無料・AI個別占い</h2><p>占い師と相談テーマを選ぶと、あなた向けのメッセージを表示します。</p></div><div class="panel"><form id="readingForm"><div class="formgrid">
+<div class="field"><label>占い師</label><select id="readerSelect"></select></div><div class="field"><label>相談テーマ</label><select id="theme"><option>総合運</option><option>恋愛・復縁</option><option>仕事・転職</option><option>金運</option><option>人間関係</option></select></div>
+<div class="field"><label>生年月日</label><input type="date" id="birth" required></div><div class="field"><label>お名前・ニックネーム（任意）</label><input id="nickname" placeholder="例：さくら"></div>
+<div class="field full"><label>相談内容（任意）</label><textarea id="question" placeholder="今、気になっていることを入力してください。"></textarea></div></div><button class="btn" type="submit" style="width:100%;margin-top:18px">無料鑑定を受ける</button></form><div class="result" id="readingResult" aria-live="polite"><h3 id="readingHeading"></h3><p id="readingText"></p><p id="readingAdvice"></p><p class="small">※無料鑑定は簡易版です。有料鑑定は決済完了後にAIで作成し、メールでお届けします。</p></div></div></div></section>
+<section id="tarot"><div class="wrap"><div class="head"><span class="eyebrow">THREE CARD TAROT</span><h2>直感で選ぶ・3枚タロット</h2><p>心を落ち着けて、気になるカードを1枚選んでください。</p></div><div class="panel"><div class="tarotrow"><button class="tarot" data-card="0">✧<span>カード A</span></button><button class="tarot" data-card="1">☾<span>カード B</span></button><button class="tarot" data-card="2">✦<span>カード C</span></button></div><div class="result" id="tarotResult"><h3 id="tarotTitle"></h3><p id="tarotText"></p><p class="small">カードの意味はエンターテインメントとしてお楽しみください。</p></div></div></div></section>
+<section id="compat" style="background:#111624"><div class="wrap"><div class="head"><span class="eyebrow">COMPATIBILITY</span><h2>生年月日で相性占い</h2><p>あなたとお相手の生年月日から、関係を育てるヒントをお届けします。</p></div><div class="panel"><form id="compatForm"><div class="formgrid"><div class="field"><label>あなたの生年月日</label><input type="date" id="birthA" required></div><div class="field"><label>お相手の生年月日</label><input type="date" id="birthB" required></div></div><button class="btn" type="submit" style="width:100%;margin-top:18px">相性を占う</button></form><div class="result" id="compatResult"><h3 id="compatScore"></h3><p id="compatText"></p><p class="small">相性は固定されたものではありません。お互いを理解するためのヒントとしてご利用ください。</p></div></div></div></section>
+<section id="menu"><div class="wrap"><div class="head"><span class="eyebrow">PRIVATE SESSION</span><h2>有料・個別鑑定メニュー</h2><p>価格は初期設定例です。公開前に内容・納期・返金条件を確定してください。</p></div><div class="grid">
+<article class="menu-card"><span class="eyebrow">LIGHT</span><h3>お試しワンポイント鑑定</h3><p>今のあなたへの短いメッセージ。初めての方にもおすすめの入門メニューです。</p><div class="price">300円 <small>税込</small></div><button class="btn pay" data-product="お試しワンポイント鑑定" data-price="300">申し込む</button></article>
+<article class="menu-card"><span class="eyebrow">ONE QUESTION</span><h3>1問・お悩み鑑定</h3><p>相談したいことをひとつ選び、具体的なヒントをお届けします。</p><div class="price">500円 <small>税込</small></div><button class="btn pay" data-product="1問・お悩み鑑定" data-price="500">申し込む</button></article>
+<article class="menu-card"><span class="eyebrow">BASIC</span><h3>テーマ別・個別鑑定</h3><p>恋愛・仕事・金運など、ひとつのテーマを丁寧に読み解きます。</p><div class="price">980円 <small>税込</small></div><button class="btn pay" data-product="テーマ別・個別鑑定" data-price="980">申し込む</button></article>
+<article class="menu-card"><span class="eyebrow">PREMIUM</span><h3>総合運プレミアム鑑定</h3><p>恋愛・仕事・金運・人間関係を総合的に読み解きます。</p><div class="price">1,980円 <small>税込</small></div><button class="btn pay" data-product="総合運プレミアム鑑定" data-price="1980">申し込む</button></article>
+<article class="menu-card"><span class="eyebrow">RELATIONSHIP</span><h3>相性・関係性鑑定</h3><p>二人の関係を見つめ直し、コミュニケーションのヒントをお伝えします。</p><div class="price">2,980円 <small>税込</small></div><button class="btn pay" data-product="相性・関係性鑑定" data-price="2980">申し込む</button></article>
+</div><p class="note">決済と鑑定メールの本番接続には、Stripe・OpenAI API・メール配信サービスの各アカウント設定が必要です。</p></div></section>
+<section style="background:#111624"><div class="wrap"><div class="head"><span class="eyebrow">DELIVERY</span><h2>鑑定結果のお届け</h2><p>申し込み内容を確認し、メールで鑑定結果をお届けする設計です。</p></div><div class="steps"><div class="step"><b>STEP 01</b><h3>メニューを選択</h3><p>希望する占い師・鑑定内容を選びます。</p></div><div class="step"><b>STEP 02</b><h3>決済・相談内容送信</h3><p>決済完了後、相談フォームから必要事項を送信します。</p></div><div class="step"><b>STEP 03</b><h3>メールで結果を受信</h3><p>鑑定結果をメールでお届けします。自動送信にはサーバー設定が必要です。</p></div></div><div class="panel" style="margin-top:20px;text-align:center"><h3 style="font-weight:500">鑑定結果のメール送信</h3><p style="font-size:13px;color:var(--muted)">本番運用では決済完了を確認し、AIで生成した鑑定文をメール配信サービスから自動送信します。</p><a class="btn secondary" href="mailto:CONTACT_EMAIL@example.com?subject=占彩堂へのお問い合わせ">お問い合わせ（メール）</a></div></div></section>
+</main>
+<footer><div class="wrap">© 占彩堂 | <a href="mailto:CONTACT_EMAIL@example.com">お問い合わせ</a> | <a href="PRIVACY_POLICY_URL">プライバシーポリシー</a> | <a href="LEGAL_NOTICE_URL">特定商取引法に基づく表記</a><p class="note">占いは娯楽・自己理解のためのサービスです。将来や結果を保証するものではなく、医療・法律・投資等の専門的助言に代わるものではありません。AIによる鑑定であることを明示しています。</p></div></footer>
+<script>
+const readers=[
+{name:"月詠（つくよみ）",icon:"☾",field:"総合運・人生の流れ",desc:"静かな言葉で、今のあなたの流れと次の一歩を読み解きます。",style:"月と星の象徴を使った穏やかな語り口"},
+{name:"愛莉（あいり）",icon:"♡",field:"恋愛・復縁・相性",desc:"恋愛や人間関係の悩みに寄り添い、関係を育てるヒントを届けます。",style:"優しく共感的な語り口"},
+{name:"玄真（げんしん）",icon:"♜",field:"仕事・転職・金運",desc:"現実的な視点を大切に、選択肢を整理するメッセージを届けます。",style:"落ち着いた分析的な語り口"}
+];
+const grid=document.getElementById("readerGrid"),select=document.getElementById("readerSelect");
+readers.forEach((r,i)=>{grid.insertAdjacentHTML("beforeend",`<article class="reader"><div class="avatar">${r.icon}</div><h3>${r.name}</h3><div class="special">${r.field}</div><p>${r.desc}</p><button class="btn secondary choose" data-index="${i}">この占い師に相談</button></article>`);select.add(new Option(r.name+"｜"+r.field,i));});
+document.querySelectorAll(".choose").forEach(b=>b.onclick=()=>{select.value=b.dataset.index;document.getElementById("free").scrollIntoView({behavior:"smooth"});});
+const copy=[
+["今は、これまでの経験を振り返り、心の中の優先順位を整える時期のようです。すぐに答えを出そうとせず、何を大切にしたいかを言葉にしてみましょう。","今日できる小さな行動をひとつ決めてみてください。大きな決断より、無理なく続けられる一歩が流れを整える助けになります。"],
+["新しい視点を取り入れることで、今まで見えなかった選択肢に気づけそうです。信頼できる人との会話や、普段と違う行動にヒントがありそうです。","気になることを紙に書き出し、できることから試してみましょう。自分の気持ちと現実の状況の両方を確かめることが大切です。"],
+["周囲に気を配るのと同じくらい、自分自身の心にも目を向けたいタイミングです。無理をしていないか、少し立ち止まって確認してみましょう。","安心できる相手に気持ちを話す、休む時間を確保するなど、自分をいたわる選択をひとつ取り入れてみてください。"],
+["積み重ねてきた努力を見直すことで、次に進むための土台が見つかりそうです。目先の結果だけで判断せず、続けてきたことにも目を向けてください。","予定や目標を小さく整理し、優先順位をつけてみましょう。焦らず着実に進めることが、納得できる選択につながります。"]
+];
+document.getElementById("readingForm").onsubmit=e=>{e.preventDefault();let b=document.getElementById("birth").value;let n=[...b].reduce((a,c)=>a+c.charCodeAt(0),0)+Number(select.value)*7;let r=copy[n%4],person=readers[Number(select.value)].name,theme=document.getElementById("theme").value,nick=document.getElementById("nickname").value;document.getElementById("readingHeading").textContent=(nick?nick+"様へ｜":"")+person+"からのメッセージ";document.getElementById("readingText").textContent=theme+"について： "+r[0];document.getElementById("readingAdvice").textContent="次の一歩： "+r[1];document.getElementById("readingResult").classList.add("show");};
+const tarot=[
+["星（The Star）","希望と回復の象徴。今は自分の可能性を信じ、心が落ち着く習慣を取り戻すことがテーマです。小さな希望を具体的な行動に変えてみましょう。"],
+["節制（Temperance）","調和とバランスの象徴。急いで結論を出すより、異なる考えや状況の間にちょうどよい折り合いを探すとよさそうです。"],
+["力（Strength）","内なる強さの象徴。強引に進めるのではなく、思いやりと粘り強さを使うことが鍵です。自分にも相手にも優しく向き合いましょう。"]
+];
+document.querySelectorAll(".tarot").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tarot").forEach(x=>x.classList.remove("chosen"));b.classList.add("chosen");let t=tarot[Number(b.dataset.card)];document.getElementById("tarotTitle").textContent=t[0];document.getElementById("tarotText").textContent=t[1];document.getElementById("tarotResult").classList.add("show");});
+document.getElementById("compatForm").onsubmit=e=>{e.preventDefault();let a=document.getElementById("birthA").value,b=document.getElementById("birthB").value;let sum=[...a+b].reduce((s,c)=>s+c.charCodeAt(0),0);let score=65+sum%31;let texts=["違いを楽しむことで、お互いの世界が広がる組み合わせ。相手の考えを決めつけず、質問することを意識してみましょう。","安心感を育てやすい組み合わせ。感謝や好意を言葉にして伝えると、関係がより温かくなりそうです。","それぞれのペースを尊重することが鍵になる組み合わせ。無理に合わせず、心地よい距離感を一緒に探してみてください。"];document.getElementById("compatScore").textContent="相性の目安："+score+"点";document.getElementById("compatText").textContent=texts[sum%3];document.getElementById("compatResult").classList.add("show");};
+document.querySelectorAll(".pay").forEach(b=>b.onclick=async()=>{
+ const email=prompt("鑑定結果を受け取るメールアドレスを入力してください。");
+ if(!email || !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)){alert("有効なメールアドレスを入力してください。");return;}
+ const question=prompt("相談内容を入力してください（個人情報・機微情報は必要以上に入力しないでください）。")||"特になし";
+ const reader=readers[Number(select.value)].name;
+ try{
+  const res=await fetch("/api/create-checkout-session",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({product:b.dataset.product,price:Number(b.dataset.price),email,question,reader})});
+  const data=await res.json();
+  if(!res.ok) throw new Error(data.error||"決済ページを開けませんでした。");
+  location.href=data.url;
+ }catch(err){alert("現在、決済機能の設定が完了していません。管理者へお問い合わせください。");}
+});
+</script></body></html>
